@@ -137,4 +137,4 @@ Ah, this is important. Let's say MIT for now?
 
 ## Contact
 
-For usage, bugs, or feature requests, please open an issue on Github. For private inquiries, please email `hello@LlaMaKey.ai`.
+For usage, bugs, or feature requests, please open an issue on Github. For private inquiries, please email [Forrest Bao](https://forrestbao.github.io).
