@@ -8,9 +8,10 @@ edition = "2021"
 [dependencies]
 anyhow = "1"
 axum = { version = "0.7", features = ["http2"] }
-axum-auth = "0.7"
+bytes = "1"
 comfy-table = "7.1.0"
 dotenvy = "0.15.7"
+futures-core = "0.3"
 hyper = { version = "1.1", features = ["http1", "http2"] }
 hyper-rustls = { version = "0.26", features = [
   "http1",
@@ -29,7 +30,8 @@ pretty_env_logger = "0.5"
 rustls = "0.22"
 rustls-native-certs = "0.7"
 serde = { version = "1", features = ["derive"] }
-serde_urlencoded = "0.7"
+serde_json = { version = "1", features = ["preserve_order"] }
+sha2 = "0.10"
 strum = { version = "0.26.1", features = ["derive"] }
 tokio = { version = "1", features = [
   "sync",
@@ -37,5 +39,7 @@ tokio = { version = "1", features = [
   "macros",
   "time",
   "rt-multi-thread",
+  "signal",
 ] }
+toml = "0.8"
 tower-http = { version = "0.5", features = ["compression-full", "limit"] }
