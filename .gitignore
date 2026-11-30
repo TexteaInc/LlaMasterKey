@@ -8,3 +8,7 @@ __pycache__
 .DS_Store
 target
 *.db
+
+# LlaMaKey users file (holds user keys) and usage logs
+llamakey_users.toml
+usage/
